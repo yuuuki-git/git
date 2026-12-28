@@ -1,1 +1,1 @@
-console.log('別の変更を行います');
+console.log('pushの練習です');
